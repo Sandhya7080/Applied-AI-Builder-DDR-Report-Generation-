@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DDR Report Generation Project
 
 This project was built for the AI Generalist assignment.
@@ -91,6 +90,3 @@ python build_final_submission.py
 ## Summary
 
 This project is a Python-based DDR generation pipeline that extracts text and images from inspection and thermal PDFs, processes the findings, and creates a final structured diagnostic report in PDF format.
-=======
-# Applied-AI-Builder-DDR-Report-Generation-
->>>>>>> 0df2a93e681a0cd5887bf3f3423f27188d47997f
